@@ -1,23 +1,23 @@
 _Written for v5.2_
 
-## Overview
+## Genel Bakış
 
-The Arc object **draws an arc** within **start and end angles** and with a given **tickness**.
+Belirlenen kalınlık ile başlangıç ve bitiş açıları verilmiş bir YAY(ARC) nesnesi çizilmesi.
 
-To set the angles use the `lv_arc_set_angles(arc, start_angle, end_angle)` function. The zero degree is at the bottom of the object and the degrees are increasing in counter-clockwise direction. The angles should be in [0;360] range.
+Açıların ayarlanması için `lv_arc_set_angles(arc(yay), baslangic_acisi, bitis_acisi)` fonksiyonu kullanılır. "0" derece nesnenin alt(taban)'ından başlar ve saat tersi yönde devam eder, açı değerleri [0;360] arasında değerler olmalıdır.
 
-To **set the style** of an Arc object use `lv_arc_set_style(arc, LV_ARC_STYLE_MAIN, &style)`
+YAY(ARC) nesnesinin sitil(style) ayarlaması için `lv_arc_set_style(arc, LV_ARC_STYLE_MAIN, &style)` fonksiyonu kullanılır.
 
-## Style usage
-- **line.rounded** make the endpoints rounded (opacity won't work properly if set to 1)
-- **line.width** the thickness of the arc
-- **line.color** the color of the arc.
+## Sitil kullanımı
+- **line.rounded** bitiş noktasını yuvarlaştırmak için kullanılır (Şeffaflık(opacity) düzgün bir şekilde 1 olarak ayarlanmaz ise çalışmaz)
+- **line.width** YAY(ARC) için kalınlık ayarı.
+- **line.color** YAY(ARC) için renk ayarı.
 
-## Notes
-- The **width and height** of the Arc should be the **same**
-- The Arc is **not supports anti-aliasing** yet.
+## Notlar
+-  **genişlik ve boy** YAY(ARC) için aynı olmalıdır.
+-  YAY(ARC) **anti-aliasing** i şuan desteklememektedir.
 
-## Example
+## Örnek
 
 ![Arc image](https://raw.githubusercontent.com/wiki/littlevgl/lvgl/img/arc-lv_arc.png)
 

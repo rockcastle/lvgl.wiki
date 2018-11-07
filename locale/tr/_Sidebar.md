@@ -11,7 +11,7 @@
 * [[Coding Style Guide]]
 * [[Object types]]
   * [Arc (lv_arc)](../wiki/Arc_tr)
-  * [Bar (lv_bar)](https://github.com/littlevgl/lvgl/wiki/Bar)
+  * [Bar (lv_bar)](../wiki/Bar_tr)
   * [Base object (lv_obj)](https://github.com/littlevgl/lvgl/wiki/Base-object)
   * [Button (lv_btn)](https://github.com/littlevgl/lvgl/wiki/Button)
   * [Button matrix (lv_btnm)](https://github.com/littlevgl/lvgl/wiki/Button-matrix )

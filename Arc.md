@@ -1,4 +1,4 @@
-_Written for v5.2_
+Current version: v5.2. Previous versions: [v5.1](./Arc-v5.1), [v5.0](./Arc-v5.0)
 
 ## Overview
 

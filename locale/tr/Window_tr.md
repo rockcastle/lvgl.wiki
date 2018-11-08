@@ -1,37 +1,37 @@
-_Written for v5.1_
+_Written for v5.1_ (rev.4)
 
 ## Genel Bakış
 
 Pencereler, **en karmaşık** konteyner benzeri nesnelerden biridir. İki ana bölümden oluşur: Üstte bir **başlık** [Konteyner](./Container_tr) ve başlığın altındaki **içerik** için bir [Sayfa](../wiki/Page_tr).
 
-On the header there is **title** which can be modified by: `lv_win_set_title(win, "New title")`. The title always inherits the style of the header.
+Üstbilgi **başlığı** değiştirilebilir: `lv_win_set_title(win, "Yeni Başlık")`. Başlık, üstbilginin biçimini her zaman miraslanır.
 
-You can add **control buttons** to the right side of the header with: `lv_win_add_btn(win, "U:/close", my_close_action)`. The second parameter is an image file path, the third parameter is a function to call when the button is released. You can use **symbols** as images as well like: `lv_win_add_btn(win, SYMBOL_CLOSE, my_close_action)`. 
+Üst bilginin sağına **kontrol butonları** `lv_win_add_btn(win, "U:/close", my_close_action)` fonksiyonu ile eklenebilir. İkinci parametre bir resim dosyası yoludur, üçüncü parametre buton bırakıldığı zaman çağrılan bir fonksiyondur. **Semboller** resim gibi kullanabilir: `lv_win_add_btn(win, SYMBOL_CLOSE, my_close_action)`.  
 
-You can modify the **size of the control buttons** with the `lv_win_set_btn_size(win, new_size)` function.
+**Kontrol butonlarının boyutu** `lv_win_set_btn_size(win, yeni_boyut)` fonksiyonuyla değiştirebilir. 
 
-The scrollbar behavior can be set by `lv_win_set_sb_mode(win, LV_SB_MODE_...)`.
+Kaydırma çubuğunun davranışı `lv_win_set_sb_mode(win, LV_SB_MODE_...)` fonksiyonuyla ayarlanabilir. 
 
-To set a layout for the content use `lv_win_set_layout(win, LV_LAYOUT_...)`. 
+İçerik düzenini ayarlamak için `lv_win_set_layout(win, LV_LAYOUT_...)` fonksiyonu kullanılır.
 
 ## Biçim kullanımı
 
-Use `lv_win_set_style(win, LV_WIN_STYLE_...,  &style)` to set a new style for an element of the window:
+Pencerenin öğesine yeni bir stil ayarlamak için `lv_win_set_style(win, LV_WIN_STYLE_...,  &style)` fonksiyonu kullanılır.
 
-- **LV_WIN_STYE_BG** main background which uses all _style.body_ properties (header and content page are placed on it) (default: lv_style_plain)
-- **LV_WIN_STYLE_CONTENT_BG** content page's background which uses all _style.body_ properties (default: lv_style_transp)
-- **LV_WIN_STYLE_CONTENT_SCRL** content page's scrollable part which uses all _style.body_ properties (default: lv_style_transp)
-- **LV_WIN_STYLE_SB** scroll bar's style which uses all _style.body_ properties. hor/ver* padding sets the scrollbars' padding respectively and the inner padding sets the scrollbar's width.  (default: lv_style_pretty_color)
-- **LV_WIN_STYLE_HEADER** header's style which uses all _style.body_ properties (default: lv_style_plain_color)
-- **LV_WIN_STYLE_BTN_REL** released button's style (on header) which uses all _style.body_ properties (default: lv_style_btn_rel)
-- **LV_WIN_STYLE_BTN_PR** released button's style (on header) which uses all _style.body_ properties (default: lv_style_btn_pr)
+- **LV_WIN_STYE_BG** tüm _style.body_ özelliklerini kullanan ana arka plan(üstbilgi ve içerik yer alır) (varsayılan: lv_style_plain)
+- **LV_WIN_STYLE_CONTENT_BG** tüm _style.body_ özelliklerini kullanan içerik sayfasının arka planı (varsayılan: lv_style_transp)
+- **LV_WIN_STYLE_CONTENT_SCRL** tüm _style.body_ özelliklerini kullanan içerik sayfasının kaydırma çubuğu (varsayılan: lv_style_transp)
+- **LV_WIN_STYLE_SB** tüm _style.body_ özelliklerini kullanan kaydırma çubuğunun biçimi. Kaydırma çubuğunun dolgusu sırasıyla yatay/dikey* dolgularıyla ayarlanır ve kaydırma çubuğunun genişliği de iç dolguyla ayarlanır. (varsayılan: lv_style_pretty_color)
+- **LV_WIN_STYLE_HEADER** tüm _style.body_ özelliklerini kullanan üstbilgi biçimi (varsayılan: lv_style_plain_color)
+- **LV_WIN_STYLE_BTN_REL** tüm _style.body_ özelliklerini kullanan bırakma butonunun(üstbilgi) biçimi (varsayılan: lv_style_btn_rel)
+- **LV_WIN_STYLE_BTN_PR** tüm _style.body_ özelliklerini kullanan bırakma butonunun(üstbilgi) biçimi (default: lv_style_btn_pr)
 
 ## Notlar
 
 ## Örnek
 ![Window image](https://raw.githubusercontent.com/wiki/littlevgl/lvgl/img/window-lv_win.png)
 ```c
-/*Create a scroll bar style*/
+/*Yeni bir kaydırma çubuğu biçimi oluşturma*/
 static lv_style_t style_sb;
 lv_style_copy(&style_sb, &lv_style_plain);
 style_sb.body.main_color = LV_COLOR_BLACK;
@@ -42,18 +42,18 @@ style_sb.body.border.opa = LV_OPA_70;
 style_sb.body.radius = LV_RADIUS_CIRCLE;
 style_sb.body.opa = LV_OPA_60;
 
-/*Create a window*/
+/*Yeni bir pencere oluşturma*/
 lv_obj_t * win = lv_win_create(lv_scr_act(), NULL);
-lv_win_set_title(win, "Example window");                        /*Set the title*/
-lv_win_set_style(win, LV_WIN_STYLE_SB, &style_sb);              /*Set the scroll bar style*/
+lv_win_set_title(win, "Example window");                        /*Başlığı ayarla*/
+lv_win_set_style(win, LV_WIN_STYLE_SB, &style_sb);              /*Kaydırma çubuğunun biçimini ayarla*/
 
 
-/*Add control button to the header*/
-lv_win_add_btn(win, SYMBOL_SETTINGS, my_setup_action);            /*Add a setup button*/
-lv_win_add_btn(win, SYMBOL_CLOSE, lv_win_close_action);           /*Add close button and use built-in close action*/
+/*Üstbilgiye kontrol butonu ekleme*/
+lv_win_add_btn(win, SYMBOL_SETTINGS, my_setup_action);            /*Ayar butonu ekleme*/
+lv_win_add_btn(win, SYMBOL_CLOSE, lv_win_close_action);           /*Kapatma butonu ekleme ve kapatma aksiyonunun kullanılması*/
 
 
-/*Add some dummy content*/
+/*Model içerik ekleme*/
 lv_obj_t * txt = lv_label_create(win, NULL);
 lv_label_set_text(txt, "This is the content of the window\n\n"
                        "You can add control buttons to\nthe window header\n\n"

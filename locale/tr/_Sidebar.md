@@ -1,5 +1,5 @@
 * [Anasayfa](Home_tr)
-* [[Porting]]
+* [Porting](../wiki/Porting_tr)
 * [[PC simulator]]
 * [[Objects]]
 * [[Styles]]

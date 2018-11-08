@@ -1,8 +1,8 @@
 _Written for v5.1_
 
-## Overview
+## Genel Bakış
 
-The windows are one of the **most complex** container-like objects. They are built from two main parts: a **header** [Container](https://github.com/littlevgl/lvgl/wiki/Container) on the top and a [Page](https://github.com/littlevgl/lvgl/wiki/Page) for the **content** below the header. 
+Pencereler, **en karmaşık** konteyner benzeri nesnelerden biridir. İki ana bölümden oluşur: Üstte bir **başlık** [Konteyner](./Container_tr) ve başlığın altındaki **içerik** için bir [Sayfa](../wiki/Page_tr).
 
 On the header there is **title** which can be modified by: `lv_win_set_title(win, "New title")`. The title always inherits the style of the header.
 

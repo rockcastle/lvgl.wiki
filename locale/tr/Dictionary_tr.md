@@ -1,7 +1,7 @@
 | English | Turkish | Note |
 |---------|---------|------|
 | parent  |kapsayıcı|      |
-|         |         |      |
+| child   | alt     |      |
 |         |         |      |
 |         |         |      |
 |         |         |      |

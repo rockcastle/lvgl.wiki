@@ -14,7 +14,7 @@ The scrollbar behavior can be set by `lv_win_set_sb_mode(win, LV_SB_MODE_...)`.
 
 To set a layout for the content use `lv_win_set_layout(win, LV_LAYOUT_...)`. 
 
-## Style usage
+## Biçim kullanımı
 
 Use `lv_win_set_style(win, LV_WIN_STYLE_...,  &style)` to set a new style for an element of the window:
 
@@ -26,9 +26,9 @@ Use `lv_win_set_style(win, LV_WIN_STYLE_...,  &style)` to set a new style for an
 - **LV_WIN_STYLE_BTN_REL** released button's style (on header) which uses all _style.body_ properties (default: lv_style_btn_rel)
 - **LV_WIN_STYLE_BTN_PR** released button's style (on header) which uses all _style.body_ properties (default: lv_style_btn_pr)
 
-## Notes
+## Notlar
 
-## Example
+## Örnek
 ![Window image](https://raw.githubusercontent.com/wiki/littlevgl/lvgl/img/window-lv_win.png)
 ```c
 /*Create a scroll bar style*/

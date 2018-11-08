@@ -9,6 +9,7 @@
 * [[Drawing]]
 * [[Animations]] 
 * [[Coding Style Guide]]
+* [Sözlük](../wiki/Dictionary_tr)
 * [[Object types]]
   * [Arc (lv_arc)](../wiki/Arc_tr)
   * [Bar (lv_bar)](../wiki/Bar_tr)

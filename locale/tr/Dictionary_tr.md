@@ -3,7 +3,7 @@
 | child   | alt          |      |
 | current | geçerli      |      |
 | default | varsayılan   |      |
-| dummy   | model        |      |
+| dummy   | örnek        |      |
 | header  | üst bilgi    |      |
 | layer   | katman       |      |
 | object  | nesne        | obj  |

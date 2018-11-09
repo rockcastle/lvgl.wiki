@@ -37,5 +37,5 @@
   * [Slider (lv_slider)](https://github.com/littlevgl/lvgl/wiki/Slider)
   * [Switch (lv_sw)](https://github.com/littlevgl/lvgl/wiki/Switch)
   * [Tab view (lv_tabview)](https://github.com/littlevgl/lvgl/wiki/Tab-view)
-  * [Text area (lv_ta)](https://github.com/littlevgl/lvgl/wiki/Text-area)
+  * [Text area (lv_ta)](../wiki/Text-area_tr)
   * [Window (lv_window)](../wiki/Window_tr)

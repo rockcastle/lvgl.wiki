@@ -31,7 +31,7 @@ Pencerenin öğesine yeni bir stil ayarlamak için `lv_win_set_style(win, LV_WIN
 ## Örnek
 ![Window image](https://raw.githubusercontent.com/wiki/littlevgl/lvgl/img/window-lv_win.png)
 ```c
-/*Yeni bir kaydırma çubuğu biçimi oluşturma*/
+/*Yeni bir kaydırma çubuğu biçimi oluştur*/
 static lv_style_t style_sb;
 lv_style_copy(&style_sb, &lv_style_plain);
 style_sb.body.main_color = LV_COLOR_BLACK;
@@ -48,12 +48,12 @@ lv_win_set_title(win, "Example window");                        /*Başlığı ay
 lv_win_set_style(win, LV_WIN_STYLE_SB, &style_sb);              /*Kaydırma çubuğunun biçimini ayarla*/
 
 
-/*Üstbilgiye kontrol butonu ekleme*/
-lv_win_add_btn(win, SYMBOL_SETTINGS, my_setup_action);            /*Ayar butonu ekleme*/
-lv_win_add_btn(win, SYMBOL_CLOSE, lv_win_close_action);           /*Kapatma butonu ekleme ve kapatma aksiyonunun kullanılması*/
+/*Üstbilgiye kontrol butonu ekle*/
+lv_win_add_btn(win, SYMBOL_SETTINGS, my_setup_action);            /*Ayar butonu ekle*/
+lv_win_add_btn(win, SYMBOL_CLOSE, lv_win_close_action);           /*Kapatma butonu ekle ve kapatma aksiyonunun kullanılması*/
 
 
-/*İçerik örneği ekleme*/
+/*İçerik örneği ekle*/
 lv_obj_t * txt = lv_label_create(win, NULL);
 lv_label_set_text(txt, "This is the content of the window\n\n"
                        "You can add control buttons to\nthe window header\n\n"

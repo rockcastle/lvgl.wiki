@@ -42,7 +42,7 @@ style_sb.body.border.opa = LV_OPA_70;
 style_sb.body.radius = LV_RADIUS_CIRCLE;
 style_sb.body.opa = LV_OPA_60;
 
-/*Yeni bir pencere oluşturma*/
+/*Yeni bir pencere oluştur*/
 lv_obj_t * win = lv_win_create(lv_scr_act(), NULL);
 lv_win_set_title(win, "Example window");                        /*Başlığı ayarla*/
 lv_win_set_style(win, LV_WIN_STYLE_SB, &style_sb);              /*Kaydırma çubuğunun biçimini ayarla*/

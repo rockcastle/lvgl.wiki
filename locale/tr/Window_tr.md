@@ -23,8 +23,8 @@ Pencerenin öğesine yeni bir stil ayarlamak için `lv_win_set_style(win, LV_WIN
 - **LV_WIN_STYLE_CONTENT_SCRL** tüm _style.body_ özelliklerini kullanan içerik sayfasının kaydırma çubuğu (varsayılan: lv_style_transp)
 - **LV_WIN_STYLE_SB** tüm _style.body_ özelliklerini kullanan kaydırma çubuğunun biçimi. Kaydırma çubuğunun dolgusu sırasıyla yatay/dikey* dolgularıyla ayarlanır ve kaydırma çubuğunun genişliği de iç dolguyla ayarlanır. (varsayılan: lv_style_pretty_color)
 - **LV_WIN_STYLE_HEADER** tüm _style.body_ özelliklerini kullanan üstbilgi biçimi (varsayılan: lv_style_plain_color)
-- **LV_WIN_STYLE_BTN_REL** tüm _style.body_ özelliklerini kullanan bırakma butonunun(üstbilgi) biçimi (varsayılan: lv_style_btn_rel)
-- **LV_WIN_STYLE_BTN_PR** tüm _style.body_ özelliklerini kullanan bırakma butonunun(üstbilgi) biçimi (default: lv_style_btn_pr)
+- **LV_WIN_STYLE_BTN_REL** tüm _style.body_ özelliklerini kullanan butonu bırakman(üstbilgi) biçimi (varsayılan: lv_style_btn_rel)
+- **LV_WIN_STYLE_BTN_PR** tüm _style.body_ özelliklerini kullanan butona basma(üstbilgi) biçimi (default: lv_style_btn_pr)
 
 ## Notlar
 
@@ -53,7 +53,7 @@ lv_win_add_btn(win, SYMBOL_SETTINGS, my_setup_action);            /*Ayar butonu 
 lv_win_add_btn(win, SYMBOL_CLOSE, lv_win_close_action);           /*Kapatma butonu ekleme ve kapatma aksiyonunun kullanılması*/
 
 
-/*Model içerik ekleme*/
+/*İçerik örneği ekleme*/
 lv_obj_t * txt = lv_label_create(win, NULL);
 lv_label_set_text(txt, "This is the content of the window\n\n"
                        "You can add control buttons to\nthe window header\n\n"

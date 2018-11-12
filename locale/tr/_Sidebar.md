@@ -12,9 +12,9 @@
 * [[Object types]]
   * [Arc (lv_arc)](../wiki/Arc_tr)
   * [Bar (lv_bar)](../wiki/Bar_tr)
-  * [Base object (lv_obj)](https://github.com/littlevgl/lvgl/wiki/Base-object)
-  * [Button (lv_btn)](https://github.com/littlevgl/lvgl/wiki/Button)
-  * [Button matrix (lv_btnm)](https://github.com/littlevgl/lvgl/wiki/Button-matrix )
+  * [Base object (lv_obj)](../wiki/Base-object)
+  * [Button (lv_btn)](../wiki/Button)
+  * [Button matrix (lv_btnm)](../wiki/Button-matrix )
   * [Calendar (lv_calendar)](https://github.com/littlevgl/lvgl/wiki/Calendar)
   * [Chart (lv_chart)](https://github.com/littlevgl/lvgl/wiki/Chart)
   * [Check box (lv_cb)](https://github.com/littlevgl/lvgl/wiki/Check-box)

@@ -1,4 +1,4 @@
-_Written for v5.2_
+_Written for v5.2_(rev.5)
 
 ## Genel Bakış
 

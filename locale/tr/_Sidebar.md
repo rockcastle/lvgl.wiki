@@ -1,5 +1,5 @@
 * [Anasayfa](Home_tr)
-* [[Porting]]
+* [Porting](../wiki/Porting_tr)
 * [[PC simulator]]
 * [[Objects]]
 * [[Styles]]
@@ -9,6 +9,7 @@
 * [[Drawing]]
 * [[Animations]] 
 * [[Coding Style Guide]]
+* [Sözlük](../wiki/Dictionary_tr)
 * [[Object types]]
   * [Arc (lv_arc)](../wiki/Arc_tr)
   * [Bar (lv_bar)](../wiki/Bar_tr)
@@ -36,5 +37,5 @@
   * [Slider (lv_slider)](https://github.com/littlevgl/lvgl/wiki/Slider)
   * [Switch (lv_sw)](https://github.com/littlevgl/lvgl/wiki/Switch)
   * [Tab view (lv_tabview)](https://github.com/littlevgl/lvgl/wiki/Tab-view)
-  * [Text area (lv_ta)](https://github.com/littlevgl/lvgl/wiki/Text-area)
-  * [Window (lv_window)](https://github.com/littlevgl/lvgl/wiki/Window)
+  * [Text area (lv_ta)](../wiki/Text-area_tr)
+  * [Window (lv_window)](../wiki/Window_tr)

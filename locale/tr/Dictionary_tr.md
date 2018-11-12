@@ -23,8 +23,8 @@
 | type      | tür          |      |
 | protection| koruma       |      |
 | built-in  | gömülü       |      |
-|           |              |      |
-|           |              |      |
+| Grow      | Büyült       |      |
+| Shrink    | Küçült       |      |
 |           |              |      |
 |           |              |      |
 |           |              |      |

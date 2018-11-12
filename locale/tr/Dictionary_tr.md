@@ -20,9 +20,9 @@
 | insert    | girmek       |      |
 | cursor    | imleç        |      |
 | padding   | dolgu        |      |
-|           |              |      |
-|           |              |      |
-|           |              |      |
+| type      | tür          |      |
+| protection| koruma       |      |
+| built-in  | gömülü       |      |
 |           |              |      |
 |           |              |      |
 |           |              |      |

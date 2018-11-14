@@ -20,7 +20,7 @@ Gösterilen **tarihi ayarlamak için** `lv_calendar_set_shown_date(calendar, &sh
  
 Dizinin yalnızca statik veya global bir değişken olması için yalnızca diziler işaretçisi kaydedilir.
 
-**Günlerin** adı, `lv_calendar_set_day_names(calendar, gun_isismleri)` ile ayarlanabilinir; burada `gun_isismleri`, `const char * gun_isismleri[7] = {"Pazar", "Pazartesi", ...};`
+**Günlerin** adları, `lv_calendar_set_day_names(calendar, gun_isismleri)` ile ayarlanabilinir; burada `gun_isismleri`, `const char * gun_isismleri[7] = {"Pazar", "Pazartesi", ...};`
 
 **Bir tarih seçmek için** eylem `v5.3`'te desteklenecek ve deneysel kullanım için şimdi `dev-5.3` dalında mevcut olacaktır.
 

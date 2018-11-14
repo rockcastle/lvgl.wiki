@@ -66,19 +66,19 @@ Nesneler için **gömülü animasyonlar** vardır. Mevcut animasyon türleri:
 
 ## Biçim Kullanımı
 
-Tüm _style.body_ özellirleri kullanır. properties are used. Default for screens  _lv_style_plain_  and _lv_style_plain_color_ for normal objects
+Tüm _style.body_ özellirleri kullanır. Normal bir nesne için varsayılan ekranlar _lv_style_plain_  and _lv_style_plain_color_.
 
 ## Örnek
-![Base object image](https://raw.githubusercontent.com/wiki/littlevgl/lvgl/img/base-obj-lv_obj.png)
+![Temel Resim nesnesi](https://raw.githubusercontent.com/wiki/littlevgl/lvgl/img/base-obj-lv_obj.png)
 ```c
-/*Create a simple base object*/
+/*Basit temel nesne oluştur*/
 lv_obj_t * obj1;
 obj1 = lv_obj_create(lv_scr_act(), NULL);
 lv_obj_set_size(obj1, 150, 40);
 lv_obj_set_style(obj1, &lv_style_plain_color);
 lv_obj_align(obj1, NULL, LV_ALIGN_IN_TOP_MID, 0, 40);
 
-/*Copy the previous object and enable drag*/
+/*Bir önceki nesneyi kopyala ve sürüklemeyi aktifleştir.*/
 lv_obj_t * obj2;
 obj2 = lv_obj_create(lv_scr_act(), obj1);
 lv_obj_set_style(obj2, &lv_style_pretty_color);
@@ -90,7 +90,7 @@ lv_style_copy(&style_shadow, &lv_style_pretty);
 style_shadow.body.shadow.width = 6;
 style_shadow.body.radius = LV_RADIUS_CIRCLE;
 
-/*Copy the previous object (drag is already enabled)*/
+/*Bir önceki nesneyi kopyala (sürükeleme önceden  aktif edilmiş)*/
 lv_obj_t * obj3;
 obj3 = lv_obj_create(lv_scr_act(), obj2);
 lv_obj_set_style(obj3, &style_shadow);

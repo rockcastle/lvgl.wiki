@@ -25,8 +25,8 @@
 | built-in  | gömülü       |      |
 | Grow      | Büyült       |      |
 | Shrink    | Küçült       |      |
-|           |              |      |
-|           |              |      |
+| callback  | Bildir       |      |
+| Toggle    | Değiştir-geç |      |
 |           |              |      |
 |           |              |      |
 |           |              |      |

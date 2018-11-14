@@ -19,7 +19,7 @@
   * [Calendar (lv_calendar)](../wiki/Calendar_tr)
   * [Chart (lv_chart)](https://github.com/littlevgl/lvgl/wiki/Chart)
   * [Check box (lv_cb)](https://github.com/littlevgl/lvgl/wiki/Check-box)
-  * [Container (lv_cont)](https://github.com/littlevgl/lvgl/wiki/Container)
+  * [Container (lv_cont)](../wiki/Container_tr)
   * [Drop down list (lv_ddlist)](https://github.com/littlevgl/lvgl/wiki/Drop-down-list)
   * [Gauge (lv_gauge)](https://github.com/littlevgl/lvgl/wiki/Gauge)
   * [Image (lv_img)](https://github.com/littlevgl/lvgl/wiki/Image)

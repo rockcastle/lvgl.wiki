@@ -27,7 +27,7 @@
 | Shrink    | Küçült       |      |
 | callback  | Bildir       |      |
 | Toggle    | Değiştir-geç |      |
-|           |              |      |
+| string    | metin        |      |
 |           |              |      |
 |           |              |      |
 |           |              |      |

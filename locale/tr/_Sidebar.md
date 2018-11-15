@@ -31,7 +31,7 @@
   * [Line meter (lv_lmeter)](../wiki/Line-meter)
   * [Label (lv_label)](../wiki/Label)
   * [Message box (lv_mbox)](../wiki/Message-box)
-  * [Page (lv_page)](../wiki/Page)
+  * [Page (lv_page)](../wiki/Page_tr)
   * [Preloader (lv_preload)](../wiki/Preloader)
   * [Roller (lv_roller)](../wiki/Roller)
   * [Slider (lv_slider)](../wiki/Slider)

@@ -28,8 +28,8 @@
 | callback  | Bildir       |      |
 | Toggle    | Değiştir-geç |      |
 | string    | metin        |      |
-|           |              |      |
-|           |              |      |
+| page      | sayfa        |      |
+| policy    | ilke         |      |
 |           |              |      |
 |           |              |      |
 |           |              |      |

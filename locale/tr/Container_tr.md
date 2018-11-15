@@ -2,7 +2,7 @@ _Written for v5.1_ (rev.3)
 
 ## Genel Bakış
 
-Konteynerler bazı özel özellirleri ile **dikdörtgen gibi nesneler**dir. 
+Konteynerler bazı özel özellirleri ile **dikdörtgen'e benzer nesneler** dir. 
 
 Konteynerlara **katman** uygulandığında alt birimlerede uygulanmış olur. Katman aralığı(mesafe) style.body.padding.hor/ver/inner özelliği ile yapılır. Olası katman seçenekleri:
 
